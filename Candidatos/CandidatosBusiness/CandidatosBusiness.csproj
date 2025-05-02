@@ -7,6 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\CandidatosData\CandidatosData.csproj" />
     <ProjectReference Include="..\CandidatosModel\CandidatosModel.csproj" />
   </ItemGroup>
 
