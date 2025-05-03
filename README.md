@@ -1,20 +1,56 @@
-# Introduction 
-TODO: Give a short introduction of your project. Let this section explain the objectives or the motivation behind this project. 
+# 📚 Nome do Projeto
 
-# Getting Started
-TODO: Guide users through getting your code up and running on their own system. In this section you can talk about:
-1.	Installation process
-2.	Software dependencies
-3.	Latest releases
-4.	API references
+## 🎯 Objetivo
 
-# Build and Test
-TODO: Describe and show how to build your code and run the tests. 
+Este projeto tem como objetivo criar uma solução baseada em arquitetura modular com foco em boas práticas de desenvolvimento. A aplicação possui uma API RESTful desenvolvida com .NET e integra-se a um banco de dados Oracle utilizando Entity Framework.
 
-# Contribute
-TODO: Explain how other users and developers can contribute to make your code better. 
+---
 
-If you want to learn more about creating good readme files then refer the following [guidelines](https://docs.microsoft.com/en-us/azure/devops/repos/git/create-a-readme?view=azure-devops). You can also seek inspiration from the below readme files:
-- [ASP.NET Core](https://github.com/aspnet/Home)
-- [Visual Studio Code](https://github.com/Microsoft/vscode)
-- [Chakra Core](https://github.com/Microsoft/ChakraCore)
+## 🧱 Estrutura do Projeto
+
+A solução está dividida em múltiplos projetos, organizados conforme a responsabilidade de cada camada:
+
+- `Candidatos.CandidatosApi` – Responsável pela exposição dos endpoints.
+- `Candidatos.CandidatosModel` – Contém os modelos e entidades.
+- `Candidatos.CandidatosBusiness` – Implementa as regras de negócio da aplicação.
+- `Candidatos.CandidatosData` – Responsável pela persistência dos dados (EF Core + Oracle).
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- .NET Core 9
+- Entity Framework Core
+- Oracle Database
+- OpenAPI
+
+---
+
+## 🚀 Como Executar o Projeto
+
+### 🔧 Pré-requisitos
+
+- .NET 9 SDK
+- Oracle Database disponível
+- Ferramenta para testes de API (Postman, Insomnia etc.)
+
+---
+
+### 🏁 Passos
+
+```bash
+# Clone o repositório
+git clone https://nagibsabbag.visualstudio.com/2tdspx-2025/_git/api-sample
+
+# Acesse a pasta do projeto
+cd Candidatos/CandidatosApi
+
+# Restaure os pacotes
+dotnet restore
+
+# Aplique as migrations (caso ainda não aplicadas)
+dotnet ef database update --project ../CandidatosData
+
+# Execute a aplicação
+dotnet run
+```

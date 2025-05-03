@@ -1,11 +1,12 @@
 ﻿@baseUrl = http://localhost:5074
+@controller = candidatos
 
 ### 🟢 GET - Listar todos os candidatos
-GET {{baseUrl}}/api/Candidatos
+GET {{baseUrl}}/api/{{controller}}
 Accept: application/json
 
 ### 🔵 POST - Criar um novo candidato
-POST {{baseUrl}}/api/Candidatos
+POST {{baseUrl}}/api/{{controller}}
 Content-Type: application/json
 {
   "nome": "Maria Souza",
@@ -14,7 +15,7 @@ Content-Type: application/json
 }
 
 ### 🔵 POST - Criar um novo candidato com id Existente
-POST {{baseUrl}}/api/Candidatos
+POST {{baseUrl}}/api/{{controller}}
 Content-Type: application/json
 {
   "id": "4f804007-d7a9-436f-9ca2-f56b2b0ea10b",
@@ -24,11 +25,11 @@ Content-Type: application/json
 }
 
 ### 🟡 GET - Obter candidato por ID
-GET {{baseUrl}}/api/Candidatos/4f804007-d7a9-436f-9ca2-f56b2b0ea10b
+GET {{baseUrl}}/api/{{controller}}/4f804007-d7a9-436f-9ca2-f56b2b0ea10b
 Accept: application/json
 
 ### 🟠 PUT - Atualizar candidato por ID
-PUT {{baseUrl}}/api/Candidatos
+PUT {{baseUrl}}/api/{{controller}}
 Content-Type: application/json
 {
   "id": "4f804007-d7a9-436f-9ca2-f56b2b0ea10b",
@@ -38,5 +39,5 @@ Content-Type: application/json
 }
 
 ### 🔴 DELETE - Remover candidato por ID
-DELETE {{baseUrl}}/api/Candidatos/4f804007-d7a9-436f-9ca2-f56b2b0ea10b
+DELETE {{baseUrl}}/api/{{controller}}/4f804007-d7a9-436f-9ca2-f56b2b0ea10b
 Accept: application/json
