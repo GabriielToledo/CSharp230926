@@ -11,7 +11,7 @@ using Oracle.EntityFrameworkCore.Metadata;
 namespace CandidatosData.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20250503152248_Initial")]
+    [Migration("20250924010024_Initial")]
     partial class Initial
     {
         /// <inheritdoc />
